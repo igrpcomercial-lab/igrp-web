@@ -55,40 +55,6 @@ const revealObserver = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-/* ─── CONTADOR REGRESIVO ─── */
-// Fecha de lanzamiento: 21 de Octubre 2026, medianoche hora CDMX (UTC-6)
-const LAUNCH_DATE = new Date('2026-08-01T00:00:00-06:00');
-
-function pad(n) { return String(n).padStart(2, '0'); }
-
-function updateCountdown() {
-  const now  = new Date();
-  const diff = LAUNCH_DATE - now;
-
-  if (diff <= 0) {
-    ['cd-days','cd-hours','cd-mins','cd-secs'].forEach(id => {
-      const el = document.getElementById(id);
-      if (el) el.textContent = '00';
-    });
-
-    const ctaText = document.getElementById('heroCTAText');
-    const cta     = document.getElementById('heroCTA');
-    if (ctaText) ctaText.textContent = 'Comprar en Amazon';
-    if (cta)     cta.setAttribute('aria-label', 'Comprar en Amazon');
-
-    const wrap = document.getElementById('countdownWrap');
-    if (wrap) wrap.style.display = 'none';
-    return;
-  }
-
-  document.getElementById('cd-days').textContent  = pad(Math.floor(diff / 86400000));
-  document.getElementById('cd-hours').textContent = pad(Math.floor((diff % 86400000) / 3600000));
-  document.getElementById('cd-mins').textContent  = pad(Math.floor((diff % 3600000)  / 60000));
-  document.getElementById('cd-secs').textContent  = pad(Math.floor((diff % 60000)    / 1000));
-}
-
-updateCountdown();
-setInterval(updateCountdown, 1000);
 
 /* ─── TALLAS ─── */
 function selectSize(btn) {
