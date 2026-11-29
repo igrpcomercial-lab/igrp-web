@@ -56,7 +56,7 @@
         "foundingLocation": "Monterrey, Nuevo León, México",
         "sameAs": [
           "https://www.instagram.com/igrp.mx",
-          "https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF&ref_=cm_sw_r_apann_ast_store_VHBNB1Z62PRKRQEVR3W8&tag=mshop-android-telcelmx-all-all-phone-pre-mx-20"
+          "https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF"
         ]
       },
       {
@@ -104,6 +104,14 @@
   <meta name="theme-color" content="#0A0A0A" />
   <link rel="manifest" href="/manifest.json" />
 
+<!-- Google Analytics 4 — PENDIENTE: sustituye G-XXXXXXXXXX por tu ID de medición (GA4 → Administrador → Flujos de datos → Web). Sin el ID real no mide nada. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
 </head>
 <body>
 
@@ -151,7 +159,7 @@
         <li><a href="#donde-comprar">Dónde Comprar</a></li>
       </ul>
 
-      <a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF&ref_=cm_sw_r_apann_ast_store_VHBNB1Z62PRKRQEVR3W8&tag=mshop-android-telcelmx-all-all-phone-pre-mx-20" target="_blank" rel="noopener" class="nav__cta" aria-label="Comprar en Amazon">
+      <a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF" target="_blank" rel="noopener" class="nav__cta" aria-label="Comprar en Amazon">
         Comprar — Amazon
       </a>
 
@@ -169,7 +177,7 @@
     <a href="#porque-igrp"   onclick="closeMenu()">Por qué IGRP</a>
     <a href="#historia"      onclick="closeMenu()">Nosotros</a>
     <a href="#donde-comprar" onclick="closeMenu()">Dónde Comprar</a>
-    <a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF&ref_=cm_sw_r_apann_ast_store_VHBNB1Z62PRKRQEVR3W8&tag=mshop-android-telcelmx-all-all-phone-pre-mx-20" target="_blank" rel="noopener" onclick="closeMenu()">Amazon →</a>
+    <a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF" target="_blank" rel="noopener" onclick="closeMenu()">Amazon →</a>
   </div>
 
   <main>
@@ -207,39 +215,11 @@
             <strong>Equipo que aguanta tanto como tú.</strong>
           </p>
 
-          <!-- Contador regresivo -->
-          <div class="hero__countdown-wrap" id="countdownWrap" aria-live="polite" aria-label="Cuenta regresiva para el lanzamiento">
-            <p class="hero__countdown-label">Lanzamiento oficial</p>
-            <div class="hero__countdown" role="timer">
-              <div class="countdown-unit">
-                <span class="countdown-unit__num" id="cd-days">00</span>
-                <span class="countdown-unit__label">Días</span>
-              </div>
-              <span class="countdown-sep" aria-hidden="true">:</span>
-              <div class="countdown-unit">
-                <span class="countdown-unit__num" id="cd-hours">00</span>
-                <span class="countdown-unit__label">Horas</span>
-              </div>
-              <span class="countdown-sep" aria-hidden="true">:</span>
-              <div class="countdown-unit">
-                <span class="countdown-unit__num" id="cd-mins">00</span>
-                <span class="countdown-unit__label">Min</span>
-              </div>
-              <span class="countdown-sep" aria-hidden="true">:</span>
-              <div class="countdown-unit">
-                <span class="countdown-unit__num" id="cd-secs">00</span>
-                <span class="countdown-unit__label">Seg</span>
-              </div>
-            </div>
-          </div>
-
           <!-- CTA -->
           <div class="hero__actions">
-            <!-- El botón cambia automáticamente al pasar la fecha de lanzamiento -->
-            <a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF&ref_=cm_sw_r_apann_ast_store_VHBNB1Z62PRKRQEVR3W8&tag=mshop-android-telcelmx-all-all-phone-pre-mx-20" target="_blank" rel="noopener"
+            <a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF" target="_blank" rel="noopener"
                class="btn-primary" id="heroCTA" aria-label="Comprar en Amazon">
-              <!-- Texto inicial: "Próximamente" o "Comprar en Amazon" según fecha -->
-              <span id="heroCTAText">Próximamente</span>
+              <span id="heroCTAText">Comprar en Amazon</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
             <a href="https://www.instagram.com/igrp.mx" target="_blank" rel="noopener" class="btn-ghost" aria-label="Seguir en Instagram">
@@ -252,7 +232,7 @@
           <div class="hero__metrics" aria-label="Datos de la marca">
             <div class="hero__metric">
               <span class="hero__metric-val">MX<span>®</span></span>
-              <span class="hero__metric-desc">Marca Registrada</span>
+              <span class="hero__metric-desc">Marca en trámite</span>
             </div>
             <div class="hero__metric">
               <span class="hero__metric-val">3<span>+</span></span>
@@ -563,6 +543,8 @@
             <div class="founder__badge">Primer Lanzamiento — 2025</div>
             <h3 class="founder__name">Faja Deportiva<br>IGRP</h3>
             <p class="founder__sku">IGRP-FDN-001 / Soporte Lumbar de Alto Desempeño</p>
+            <p style="font-family:var(--font-display);font-size:clamp(1.75rem,3vw,2.25rem);font-weight:700;color:var(--clr-bronze);margin:1rem 0 0.25rem">Desde $249 <span style="font-size:0.6em">MXN</span></p>
+            <p style="color:var(--clr-white-dim);font-size:var(--size-sm);margin:0 0 1.5rem">S/M $249 · L/XL $269 en Amazon</p>
 
             <p class="founder__desc">
               Preparado para atletas que buscan estabilidad, soporte y rendimiento real.
@@ -605,7 +587,7 @@
             <div class="founder__availability">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
               Disponible en Amazon México
-              <a href="#donde-comprar" class="founder__availability-link">Ver dónde comprar →</a>
+              <a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF" target="_blank" rel="noopener" class="founder__availability-link">Comprar en Amazon →</a>
             </div>
           </div>
 
@@ -927,7 +909,7 @@
               </div>
               <div>
                 <p class="history__datum-val">MX<span>®</span></p>
-                <p class="history__datum-desc">Marca Registrada IMPI</p>
+                <p class="history__datum-desc">Marca en trámite · IMPI</p>
               </div>
             </div>
           </div>
@@ -1029,7 +1011,11 @@
               <span>✓ Devoluciones fáciles</span>
               <span>✓ Pago seguro</span>
             </div>
-            <a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF&ref_=cm_sw_r_apann_ast_store_VHBNB1Z62PRKRQEVR3W8&tag=mshop-android-telcelmx-all-all-phone-pre-mx-20" target="_blank" rel="noopener"
+            <div style="display:flex;flex-direction:column;gap:0.5rem;margin:1.25rem 0">
+              <a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;gap:1rem;color:var(--clr-white);text-decoration:none;border-top:1px solid var(--clr-border);padding-top:0.75rem">Faja Lumbar <strong style="color:var(--clr-bronze)">desde $249</strong></a>
+              <a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;gap:1rem;color:var(--clr-white);text-decoration:none;border-top:1px solid var(--clr-border);padding-top:0.75rem">Muñequeras <strong style="color:var(--clr-bronze)">$298.99</strong></a>
+            </div>
+            <a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF" target="_blank" rel="noopener"
                class="btn-primary where-card__cta" aria-label="Comprar IGRP en Amazon México">
               Ver en Amazon.com.mx
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
@@ -1066,7 +1052,8 @@
     <!-- ============================================================
          GALERÍA INSTAGRAM (existente — mantenida)
          ============================================================ -->
-    <section class="gallery" id="galeria" aria-labelledby="gallery-heading">
+    <!-- OCULTA 28-nov-2026: sin las 6 fotos de Instagram todavía; quitar el display:none cuando estén en /assets/instagram/01–06.webp -->
+    <section class="gallery" id="galeria" aria-labelledby="gallery-heading" style="display:none">
       <div class="container">
 
         <div class="gallery__header">
@@ -1168,7 +1155,8 @@
     <!-- ============================================================
          8 — NEWSLETTER
          ============================================================ -->
-    <section class="newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+    <!-- OCULTA 28-nov-2026: el formulario no guarda los correos; reactivar cuando haya una lista real -->
+    <section class="newsletter" id="newsletter" aria-labelledby="newsletter-heading" style="display:none">
       <div class="container">
         <div class="newsletter__inner">
           <p class="eyebrow reveal">Comunidad IGRP</p>
@@ -1304,7 +1292,7 @@
                class="footer__social-btn" aria-label="Instagram de IGRP">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
             </a>
-            <a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF&ref_=cm_sw_r_apann_ast_store_VHBNB1Z62PRKRQEVR3W8&tag=mshop-android-telcelmx-all-all-phone-pre-mx-20" target="_blank" rel="noopener"
+            <a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF" target="_blank" rel="noopener"
                class="footer__social-btn" aria-label="Tienda IGRP en Amazon">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg>
             </a>
@@ -1350,7 +1338,7 @@
             <li><a href="mailto:contacto@igrp.com.mx">contacto@igrp.com.mx</a></li>
             <li><a href="https://wa.me/528116060683" target="_blank" rel="noopener">WhatsApp</a></li>
             <li><a href="https://www.instagram.com/igrp.mx" target="_blank" rel="noopener">@igrp.mx</a></li>
-            <li><a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF&ref_=cm_sw_r_apann_ast_store_VHBNB1Z62PRKRQEVR3W8&tag=mshop-android-telcelmx-all-all-phone-pre-mx-20" target="_blank" rel="noopener">Amazon México</a></li>
+            <li><a href="https://www.amazon.com.mx/stores/IGRP/page/A8774A27-81AD-4F0C-80D1-31112DBF867C?lp_asin=B0HD4D68KF" target="_blank" rel="noopener">Amazon México</a></li>
             <li style="color:var(--clr-white-dim);margin-top:0.5rem">Monterrey, N.L., México</li>
           </ul>
         </div>
@@ -1361,11 +1349,11 @@
       <div class="footer__bottom">
         <p class="footer__copy">
           &copy; 2025 <span>IGRP</span> Performance &amp; Industrial. Todos los derechos reservados.<br>
-          Marca Registrada ante el IMPI — Clase 25 — Folio 263194
+          Solicitud de marca ante el IMPI — Clase 25 — Exp. 3651842 (en trámite)
         </p>
         <nav class="footer__legal" aria-label="Páginas legales">
-          <a href="#">Aviso de Privacidad</a>
-          <a href="#">Términos de Uso</a>
+          <a href="/aviso-privacidad.html">Aviso de Privacidad</a>
+          <a href="/terminos.html">Términos de Uso</a>
         </nav>
       </div>
 
