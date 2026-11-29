@@ -581,6 +581,7 @@
                 <button class="size-btn" aria-label="Talla L" onclick="selectSize(this)">L</button>
                 <button class="size-btn" aria-label="Talla XL" onclick="selectSize(this)">XL</button>
               </div>
+              <p style="margin:0.75rem 0 0"><a href="#guia-tallas" style="color:var(--clr-bronze);font-size:var(--size-sm);text-decoration:underline;text-underline-offset:3px">¿Cómo medir tu cintura? Ver guía de tallas →</a></p>
             </div>
 
             <!-- Disponibilidad — sin botón de compra aquí -->
@@ -592,6 +593,75 @@
           </div>
 
         </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         GUÍA DE TALLAS — Faja Sacrolumbar
+         Agregada 29-nov-2026 (ronda 3). Datos del propietario
+         (imagen enviada 2026-11-29). Solo S–XL: XXL no se vende
+         en Amazon y queda fuera a propósito.
+         Ubicación: entre la sección de producto (Founder) y el
+         Roadmap. Sin número de sección para no renumerar la 4–8.
+         ============================================================ -->
+    <section class="size-guide" id="guia-tallas" aria-labelledby="size-guide-heading" style="padding-block:var(--space-2xl);background:var(--clr-surface);border-top:1px solid var(--clr-border)">
+      <div class="container">
+
+        <p class="eyebrow reveal">Faja Sacrolumbar</p>
+        <h2 class="section-title reveal reveal-delay-1" id="size-guide-heading">
+          Guía de <span style="color:var(--clr-bronze)">tallas</span>
+        </h2>
+        <p class="reveal reveal-delay-2" style="color:var(--clr-white-dim);max-width:640px">
+          Elige la talla correcta para máximo soporte y comodidad. Mide tu cintura
+          con una cinta métrica y busca tu medida en la tabla.
+        </p>
+
+        <div class="reveal" style="overflow-x:auto;margin-top:2rem">
+          <table style="width:100%;max-width:720px;border-collapse:collapse;text-align:left">
+            <thead>
+              <tr style="background:var(--clr-bronze);color:var(--clr-black)">
+                <th scope="col" style="padding:0.9rem 1rem;font-family:var(--font-display);letter-spacing:0.08em;text-transform:uppercase;font-size:var(--size-sm)">Talla</th>
+                <th scope="col" style="padding:0.9rem 1rem;font-family:var(--font-display);letter-spacing:0.08em;text-transform:uppercase;font-size:var(--size-sm)">Cintura (cm)</th>
+                <th scope="col" style="padding:0.9rem 1rem;font-family:var(--font-display);letter-spacing:0.08em;text-transform:uppercase;font-size:var(--size-sm)">Cintura (pulgadas)</th>
+              </tr>
+            </thead>
+            <tbody style="color:var(--clr-white)">
+              <tr style="border-bottom:1px solid var(--clr-border)">
+                <td style="padding:0.9rem 1rem;font-weight:700">S — Chica</td>
+                <td style="padding:0.9rem 1rem">71 – 83 cm</td>
+                <td style="padding:0.9rem 1rem">26" – 30"</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--clr-border)">
+                <td style="padding:0.9rem 1rem;font-weight:700">M — Mediana</td>
+                <td style="padding:0.9rem 1rem">83 – 91 cm</td>
+                <td style="padding:0.9rem 1rem">30" – 34"</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--clr-border)">
+                <td style="padding:0.9rem 1rem;font-weight:700">L — Grande</td>
+                <td style="padding:0.9rem 1rem">92 – 102 cm</td>
+                <td style="padding:0.9rem 1rem">34" – 38"</td>
+              </tr>
+              <tr>
+                <td style="padding:0.9rem 1rem;font-weight:700">XL — Extra Grande</td>
+                <td style="padding:0.9rem 1rem">103 – 117 cm</td>
+                <td style="padding:0.9rem 1rem">38" – 42"</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="reveal" style="margin-top:1.25rem;padding:0.9rem 1rem;border-left:3px solid var(--clr-bronze);color:var(--clr-bronze);font-size:var(--size-sm);max-width:720px">
+          <strong>Si estás entre dos tallas, elige la más grande</strong> para mayor comodidad.
+        </p>
+
+        <h3 class="reveal" style="font-family:var(--font-display);font-size:1.25rem;margin:2.5rem 0 1rem">¿Cómo medir tu cintura?</h3>
+        <ol class="reveal" style="margin:0;padding-left:1.25rem;color:var(--clr-white-dim);max-width:640px;line-height:1.9">
+          <li>Colócate de pie y relaja el abdomen.</li>
+          <li>Rodea tu cintura con una cinta métrica a la altura del ombligo.</li>
+          <li>La cinta debe quedar ajustada pero sin comprimir.</li>
+          <li>Consulta la tabla y elige tu talla ideal.</li>
+        </ol>
+
       </div>
     </section>
 
@@ -1022,8 +1092,9 @@
             </a>
           </article>
 
+          <!-- OCULTA 29-nov-2026: canal USA aún no existe (piloto Q2/Q3 2027); quitar el display:none al lanzar Amazon USA -->
           <!-- Amazon USA — Próximamente -->
-          <article class="where-card reveal reveal-delay-1">
+          <article class="where-card reveal reveal-delay-1" style="display:none">
             <div class="where-card__header">
               <div class="where-card__logo-wrap" aria-hidden="true">
                 <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg>
